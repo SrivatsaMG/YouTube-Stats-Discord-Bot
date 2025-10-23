@@ -1,0 +1,23 @@
+{
+  "name": "youtube-discord-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["discord", "bot", "youtube", "monitoring"],
+  "author": "",
+  "license": "ISC",
+  "description": "Discord bot that monitors YouTube channels and displays live stats",
+  "dependencies": {
+    "axios": "^1.12.2",
+    "cheerio": "^1.1.2",
+    "discord.js": "^14.23.2",
+    "dotenv": "^17.2.3",
+    "fast-xml-parser": "^5.3.0",
+    "node-cron": "^4.2.1",
+    "node-fetch": "^3.3.2"
+  }
+}
